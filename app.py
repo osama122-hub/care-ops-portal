@@ -10,7 +10,7 @@ st.set_page_config(
     layout="centered",
 )
 
-https://ontimeits.com/demo?via=home-care
+PRIMARY_REFERRAL_LINK = "https://ontimeits.com/demo?via=home-care"
 PRIMARY_REFERRAL_LINK = "https://YOUR_REFERRAL_LINK_HERE"
 
 # Capture incoming referral tag from URL (?ref=AgencyName)
