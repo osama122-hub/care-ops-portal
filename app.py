@@ -106,7 +106,7 @@ if st.button("🚀 Generate My Free AI Operations Audit", type="primary", use_co
                     Keep it punchy, practical, and easy to scan with bullet points.
                     """
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash",
+                        model="gemini-3.5-flash-lite",
                         contents=prompt,
                     )
 
